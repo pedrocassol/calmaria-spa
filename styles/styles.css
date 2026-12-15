@@ -68,6 +68,10 @@ header #home .btn-main {
   outline: none;
   border-radius: 66px;
   background: #CAD4FA;
+  transition: background 0.3s ease;
+}
+header #home .btn-main:hover {
+  background: #4e75ff;
 }
 
 #nosso-espaco {

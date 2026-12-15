@@ -68,6 +68,11 @@ header {
       outline: none;
       border-radius: 66px;
       background: variaveis.$cor-default;
+      transition: background 0.3s ease;
+
+      &:hover {
+        background: variaveis.$cor-secundaria;
+      }
     }
   }
 }
