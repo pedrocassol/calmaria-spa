@@ -1,0 +1,11 @@
+@use '../abstract/variaveis';
+@use '../abstract/mixins';
+
+footer {
+  background: variaveis.$cor-quaternaria;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+
+  @include mixins.ff-fs-cl(variaveis.$ft-textos, 1.3rem, variaveis.$cor-primaria);
+}
