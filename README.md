@@ -4,6 +4,10 @@ Landing page de um spa fictício, desenvolvida como projeto prático durante o c
 
 O projeto apresenta uma identidade visual voltada ao bem-estar e relaxamento, com uma interface que reúne informações sobre o espaço, serviços oferecidos e canais de contato.
 
+## Visualização
+
+Acesse a versão publicada do projeto: [Calmaria Spa](https://pedrocassol.github.io/calmaria-spa/)
+
 ## Tecnologias
 
 - HTML5
@@ -80,5 +84,3 @@ npx sass --watch styles/styles.scss:styles/styles.css
 ```
 
 Com a compilação ativa, abra o `index.html` utilizando um servidor local.
-
----
